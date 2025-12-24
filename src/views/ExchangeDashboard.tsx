@@ -24,6 +24,8 @@ import {
   getWatchlist,
   getTransactions,
 } from "../services/dashboard.service";
+import RecentActivity from "../components/dashboard/RecentActivity";
+
 
 const ExchangeDashboard: React.FC = () => {
   const [selectedTimeRange, setSelectedTimeRange] = useState("24H");
@@ -345,6 +347,10 @@ const ExchangeDashboard: React.FC = () => {
             ))}
           </div>
         </div>
+      </div>
+
+      <div className="mt-12">
+        <RecentActivity transactions={transactions} />
       </div>
 
       <div className="bg-white/5 backdrop-blur-sm rounded-lg border border-white/10 p-6 mb-8 mt-12">
